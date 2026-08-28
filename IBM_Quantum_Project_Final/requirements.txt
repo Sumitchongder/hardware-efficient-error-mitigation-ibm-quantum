@@ -1,6 +1,0 @@
-qiskit==2.5.0
-qiskit-ibm-runtime==0.48.0
-numpy
-pandas
-matplotlib
-scipy
