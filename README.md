@@ -188,9 +188,7 @@ Offline analysis should be preferred whenever hardware execution is not required
 
 **Sumit Tapas Chongder**  
 Indian Institute of Technology Jodhpur  
-Quantum Information and Computation research
-
-Supervisor: **Kirankumar R. Hiremath**
+Department of Physics and Department of Computer Science & Engineering
 
 ## Citation
 
