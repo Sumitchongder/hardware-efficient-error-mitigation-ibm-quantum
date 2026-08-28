@@ -1,0 +1,32 @@
+cff-version: 1.2.0
+title: "Hardware-Aware Error Mitigation and Shot-Efficient Sampling on IBM Quantum Hardware"
+message: "If you use this software, experiment protocol, or repository artifacts, please cite this repository."
+type: software
+version: "1.0.0"
+date-released: "2026-08-28"
+repository-code: "https://github.com/Sumitchongder/hardware-efficient-error-mitigation-ibm-quantum"
+license: "Apache-2.0"
+authors:
+  - family-names: "Chongder"
+    given-names: "Sumit Tapas"
+    affiliation: "Indian Institute of Technology Jodhpur"
+    orcid: "https://orcid.org/0009-0005-9866-8483"
+  - family-names: "Hiremath"
+    given-names: "Kirankumar R."
+    affiliation: "Indian Institute of Technology Jodhpur"
+keywords:
+  - quantum computing
+  - quantum error mitigation
+  - zero-noise extrapolation
+  - sampling
+  - IBM Quantum
+  - Qiskit
+  - quantum hardware
+  - dynamical decoupling
+  - readout mitigation
+abstract: >-
+  Research software and experimental artifacts for a hardware-aware,
+  fixed-budget study of finite-shot sampling and quantum error mitigation
+  on a physical IBM Quantum processor. The workflow includes calibration-aware
+  qubit selection, sampling analysis, zero-noise extrapolation, dynamical
+  decoupling, readout correction, repeated measurements, and uncertainty analysis.
