@@ -12,7 +12,7 @@
 
 **Hardware-Efficient Error Mitigation and Shot-Efficient Sampling on IBM Quantum Hardware**
 
-**Sumit Chongder (Indian Institute of Technology Jodhpur)**
+**Author: Sumit Chongder (Indian Institute of Technology Jodhpur)**
 
 **arXiv:2608.28535 [quant-ph] · Submitted 28 August 2026**
 
