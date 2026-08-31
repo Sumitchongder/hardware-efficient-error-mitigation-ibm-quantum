@@ -1,4 +1,4 @@
-# Hardware-Aware Error Mitigation and Shot-Efficient Sampling on IBM Quantum Hardware
+# Hardware-Efficient Error Mitigation and Shot-Efficient Sampling on IBM Quantum Hardware
 
 > A reproducible Qiskit study of finite-shot sampling, hardware-aware circuit placement, and error-mitigation behavior on a real IBM Quantum processor under a constrained QPU budget.
 
