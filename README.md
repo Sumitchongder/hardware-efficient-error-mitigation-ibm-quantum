@@ -5,11 +5,31 @@
 [![Qiskit](https://img.shields.io/badge/Qiskit-2.5.0-6929C4.svg)](https://www.ibm.com/quantum/qiskit)
 [![IBM Quantum Runtime](https://img.shields.io/badge/IBM%20Quantum%20Runtime-0.48.0-0F62FE.svg)](https://www.ibm.com/quantum)
 [![Hardware](https://img.shields.io/badge/hardware-IBM%20Quantum%20Heron-161616.svg)](https://www.ibm.com/quantum)
+[![arXiv](https://img.shields.io/badge/arXiv-2608.28535-b31b1b.svg)](https://arxiv.org/abs/2608.28535)
 [![License](https://img.shields.io/badge/code-Apache--2.0-blue.svg)](LICENSE)
+
+## Associated Paper
+
+**Hardware-Efficient Error Mitigation and Shot-Efficient Sampling on IBM Quantum Hardware**
+
+**Sumit Chongder (Indian Institute of Technology Jodhpur)**
+
+**arXiv:2608.28535 [quant-ph] · Submitted 28 August 2026**
+
+> This repository is the implementation and reproducibility companion to the associated research manuscript.
+
+📄 **Paper:** https://arxiv.org/abs/2608.28535  
+🔗 **DOI:** https://doi.org/10.48550/arXiv.2608.28535
+
+The manuscript presents an experimental study of error mitigation and finite-shot sampling on superconducting quantum hardware under a constrained execution budget. It combines calibration-aware qubit selection, circuit-depth scaling, zero-noise extrapolation, dynamical decoupling, readout-error mitigation, repeated-shot estimation, and adaptive shot allocation across ideal simulation, noise-model simulation, and physical-device execution.
+
+The study investigates how mitigation performance changes with circuit depth, effective noise scale, qubit connectivity, and measurement budget, using expectation-value error, mean-squared error, statistical uncertainty, and mitigation gain as evaluation metrics.
+
+---
 
 ## What this repository is
 
-This repository is the research implementation and experimental record accompanying a study of **sampling cost and error mitigation on physical quantum hardware**.
+This repository is the research implementation and experimental record accompanying the study of **sampling cost and error mitigation on physical quantum hardware**.
 
 The central engineering question is deliberately narrow:
 
